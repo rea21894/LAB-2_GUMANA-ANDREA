@@ -1,0 +1,163 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    color: #2e7d5e;
+    text-align: center;
+}
+
+h3 {
+    color: #555;
+}
+
+header {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+header ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+header li {
+    background-color: #2e7d5e;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    min-width: 150px;
+}
+
+nav {
+    background-color: #2e7d5e;
+    padding: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    margin: 0 5px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #1e4d3a;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+
+section > h3:first-child {
+    color: #2e7d5e;
+    margin-top: 0;
+    border-bottom: 2px solid #2e7d5e;
+    padding-bottom: 10px;
+}
+
+article {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+article h3 {
+    margin-top: 0;
+    color: #2e7d5e;
+}
+
+article img {
+    border: 2px solid #ddd;
+    max-width: 150px;
+    display: block;
+    margin: 10px 0;
+}
+
+form {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+form p {
+    margin-bottom: 15px;
+}
+
+label {
+    display: inline-block;
+    width: 100px;
+    font-weight: bold;
+    color: #333;
+}
+
+input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+    width: 250px;
+}
+
+input:focus {
+    border-color: #2e7d5e;
+    background-color: white;
+}
+
+form p:last-child {
+    text-align: center;
+    margin-top: 20px;
+}
+
+button {
+    background-color: #2e7d5e;
+    color: white;
+    padding: 10px 30px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    display: inline-block;
+    margin: 0 auto;
+}
+
+button:hover {
+    background-color: #1e4d3a;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 10px;
+    background-color: #666;
+    color: white;
+}
+
+a {
+    color: #2e7d5e;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #1e4d3a;
+}
